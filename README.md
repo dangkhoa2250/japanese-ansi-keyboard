@@ -20,3 +20,7 @@ AutoHotkey v2 script for Windows that makes a US ANSI keyboard (e.g. HHKB) usabl
 - Some mappings were tested on Windows 11 with the Microsoft Japanese IME. The 変換 key on the laptop did not reach AutoHotkey's hook in testing, so that mapping may not work on every laptop.
 - Ctrl+Space behavior depends on the IME honoring VK_DBE_ALPHANUMERIC.
 - Commas, periods, and hyphens are not remapped, so they may behave differently in IME romaji mode.
+
+## Optional: `hhkb.ahk` (swap Win and Alt)
+
+`hhkb.ahk` swaps Left Win with Left Alt and Right Win with Right Alt, so the modifiers sit in Mac-style positions (Cmd/Option). Run it alongside `hhkb_ansi_symbols.ahk` if you want that layout.
